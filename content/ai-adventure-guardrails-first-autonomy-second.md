@@ -26,7 +26,7 @@ and underneath everything sits one principle that must remain non-negotiable:
 
 # First, remember the humans
 
-I explored this previously in [Zero or One, not Fault Lines - Did We Remember the Humans?](https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-did-we-remember-the-humans/). The Agentic SDLC cannot simply be a technology transformation. It is a people transformation, and future-proofing our engineers, architects, product teams and leaders is every bit as important as experimenting with the latest agents.
+I explored this previously in [Zero or One, not Fault Lines - Did We Remember the Humans?](https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-did-we-remember-the-humans.html). The Agentic SDLC cannot simply be a technology transformation. It is a people transformation, and future-proofing our engineers, architects, product teams and leaders is every bit as important as experimenting with the latest agents.
 
 As agents take on more execution, human engineering does not become less important. Judgement, curiosity, critical thinking, stakeholder understanding and accountability become more important because the volume and velocity of what can be produced increases dramatically. An agent may eventually be able to design, code, test and deploy a change, but somebody still needs to understand why the change exists, whether it solves the right problem and whether the resulting risk is acceptable.
 
@@ -36,7 +36,7 @@ We should therefore bring our people with us, giving them the opportunity to exp
 
 Our current SDLC, people, processes and products represent years of investment, learning and engineering experience. Agentic engineering does not suddenly make that investment obsolete, unless you are willing to risk sustainability and resilience of your existing systems. We are not! 
 
-That is why [Zero or One, not Fault Lines - Is Azure DevOps Doomed?](https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-is-azure-devops-doomed/) asked a deliberately uncomfortable question. When a vendor encourages us to move from Azure DevOps to GitHub Enterprise, we should resist making the destination the decision. We should ask WHY, and then ask it again. Five times is a decent start. 
+That is why [Zero or One, not Fault Lines - Is Azure DevOps Doomed?](https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-is-azure-devops-doomed.html) asked a deliberately uncomfortable question. When a vendor encourages us to move from Azure DevOps to GitHub Enterprise, we should resist making the destination the decision. We should ask WHY, and then ask it again. Five times is a decent start. 
 If the answer ultimately demonstrates better stakeholder experience, meaningful risk reduction, cost avoidance or capabilities we genuinely cannot achieve with our current investment, excellent. We have found a reason to change. However, “because agentic is the future” is not a business case.
 
 The destination may eventually be radically different from today. That does not mean we need to burn the bridge behind us before we have crossed it. This is the reason we are explicitly asked to leave our current core operation hats outside the agentic experimentation space, and vice versa, to ensure that experimentation does not compromise the stability and integrity of our existing systems.
@@ -49,7 +49,7 @@ This brings us to what I believe should be one of our earliest Agentic SDLC inve
 > **Guardrails.**
 >
 
-Without guardrails, artificial intelligence will not magically solve existing inconsistencies. It may industrialise them. Architectural drift, inconsistent engineering practices, duplicated products and technical debt can all happen at machine speed when the cost of generating another solution approaches zero. This is the challenge I explored in [Zero or One, not Fault Lines - Is AI Arrogant, Ignorant, or Does It Simply Know Better?](https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-is-ai-arrogant-ignorant-or-does-it-simply-know-better/). If an agent ignores our preferred architecture or engineering practice, the interesting question is whether the agent behaved badly or whether we failed to make that practice explicit, discoverable and enforceable.
+Without guardrails, artificial intelligence will not magically solve existing inconsistencies. It may industrialise them. Architectural drift, inconsistent engineering practices, duplicated products and technical debt can all happen at machine speed when the cost of generating another solution approaches zero. This is the challenge I explored in [Zero or One, not Fault Lines - Is AI Arrogant, Ignorant, or Does It Simply Know Better?](https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-is-ai-arrogant-ignorant-or-does-it-simply-know-better.html). If an agent ignores our preferred architecture or engineering practice, the interesting question is whether the agent behaved badly or whether we failed to make that practice explicit, discoverable and enforceable.
 
 Our opportunity is therefore bigger than writing better documentation. We need to progressively turn our guardrails into versioned, reusable and machine-consumable engineering assets that humans and agents can understand and apply.
 
