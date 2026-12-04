@@ -1,5 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title></title><link href="https://wsbctechnicalblog.github.io/" rel="alternate"></link><link href="https://wsbctechnicalblog.github.io/feeds/all.atom.xml" rel="self"></link><id>https://wsbctechnicalblog.github.io/</id><updated>2026-11-20T00:00:00-08:00</updated><entry><title>Zero or One, not Fault Lines - Is AI Arrogant, Ignorant, or Does It Simply Know Better?</title><link href="https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-ai-arrogance.html" rel="alternate"></link><published>2026-11-20T00:00:00-08:00</published><updated>2026-11-20T00:00:00-08:00</updated><author><name>Willy-Peter Schaub</name></author><id>tag:wsbctechnicalblog.github.io,2026-11-20:/zero-or-one-not-fault-lines-ai-arrogance.html</id><summary type="html">&lt;p&gt;My months-long battle with contractions, Agent Ubuntu, an unfortunately timed Microsoft 365 outage, and a growing question about how much we should trust our AI colleagues.&lt;/p&gt;</summary><content type="html">&lt;p&gt;For months, I have been fighting a battle with Microsoft 365 Copilot.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title></title><link href="https://wsbctechnicalblog.github.io/" rel="alternate"></link><link href="https://wsbctechnicalblog.github.io/feeds/all.atom.xml" rel="self"></link><id>https://wsbctechnicalblog.github.io/</id><updated>2026-12-04T00:00:00-08:00</updated><entry><title>AI Adventure Day 1 - Guardrails First Autonomy Second</title><link href="https://wsbctechnicalblog.github.io/ai-adventure-guardrails-first-autonomy-second.html" rel="alternate"></link><published>2026-12-04T00:00:00-08:00</published><updated>2026-12-04T00:00:00-08:00</updated><author><name>Wily-Peter Schaub</name></author><id>tag:wsbctechnicalblog.github.io,2026-12-04:/ai-adventure-guardrails-first-autonomy-second.html</id><summary type="html">&lt;p&gt;Our first step into the Agentic SDLC is not to unleash autonomous agents. It is to future-proof our people, protect what already works, and establish the guardrails that allow humans and agents to move forward together.&lt;/p&gt;</summary><content type="html">&lt;p&gt;There is a lot to be excited about. Artificial intelligence is evolving at extraordinary speed, and agents are moving from answering questions to reasoning, creating, testing and increasingly acting. The Software Development Life Cycle (SDLC) of tomorrow will not simply be a faster version of what we have today ... it will be radically different.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;img alt="AI Adventure Journal" src="../images/ai-adventure-journal-0.png"&gt; &lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;That should excite us. It should also make us pause, because our biggest risk is not necessarily moving too slowly. It is becoming so captivated by vendor enthusiasm, impressive demonstrations and ever more sophisticated “hello world” moments that we start dismantling proven investments before we understand the problem we are trying to solve.&lt;/p&gt;
+&lt;p&gt;Our first step into the Agentic SDLC should therefore be deliberately grounded:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;future-proof our people,&lt;/li&gt;
+&lt;li&gt;protect what works,&lt;/li&gt;
+&lt;li&gt;establish the guardrails that allow us to proceed into the future safely,&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;and underneath everything sits one principle that must remain non-negotiable:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Accountability never transfers to the agent.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1&gt;First, remember the humans&lt;/h1&gt;
+&lt;p&gt;I explored this previously in &lt;a href="/zero-or-one-not-fault-lines-.did-we-remember-the-humans.html"&gt;Zero or One, not Fault Lines - Did We Remember the Humans?&lt;/a&gt;. The Agentic SDLC cannot simply be a technology transformation. It is a people transformation, and future-proofing our engineers, architects, product teams and leaders is every bit as important as experimenting with the latest agents.&lt;/p&gt;
+&lt;p&gt;As agents take on more execution, human engineering does not become less important. Judgement, curiosity, critical thinking, stakeholder understanding and accountability become more important because the volume and velocity of what can be produced increases dramatically. An agent may eventually be able to design, code, test and deploy a change, but somebody still needs to understand why the change exists, whether it solves the right problem and whether the resulting risk is acceptable.&lt;/p&gt;
+&lt;p&gt;We should therefore bring our people with us, giving them the opportunity to experiment, learn and challenge assumptions. This is not humans versus agents. It is about discovering how people and agents can work together, where each creates the greatest value.&lt;/p&gt;
+&lt;h1&gt;Protect what we have while exploring what comes next&lt;/h1&gt;
+&lt;p&gt;Our current SDLC, people, processes and products represent years of investment, learning and engineering experience. Agentic engineering does not suddenly make that investment obsolete, unless you are willing to risk sustainability and resilience of your existing systems. We are not! &lt;/p&gt;
+&lt;p&gt;That is why &lt;a href="/zero-or-one-not-fault-lines-is-azure-devops-doomed.html"&gt;Zero or One, not Fault Lines - Is Azure DevOps Doomed?&lt;/a&gt; asked a deliberately uncomfortable question. When a vendor encourages us to move from Azure DevOps to GitHub Enterprise, we should resist making the destination the decision. We should ask WHY, and then ask it again. Five times is a decent start. 
+If the answer ultimately demonstrates better stakeholder experience, meaningful risk reduction, cost avoidance or capabilities we genuinely cannot achieve with our current investment, excellent. We have found a reason to change. However, “because agentic is the future” is not a business case.&lt;/p&gt;
+&lt;p&gt;The destination may eventually be radically different from today. That does not mean we need to burn the bridge behind us before we have crossed it. This is the reason we are explicitly asked to leave our current core operation hats outside the agentic experimentation space, and vice versa, to ensure that experimentation does not compromise the stability and integrity of our existing systems.&lt;/p&gt;
+&lt;h1&gt;Guardrails first. Autonomy second.&lt;/h1&gt;
+&lt;p&gt;This brings us to what I believe should be one of our earliest Agentic SDLC investments: &lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Guardrails.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Without guardrails, artificial intelligence will not magically solve existing inconsistencies. It may industrialise them. Architectural drift, inconsistent engineering practices, duplicated products and technical debt can all happen at machine speed when the cost of generating another solution approaches zero. This is the challenge I explored in &lt;a href="/zero-or-one-not-fault-lines-ai-arrogance.html"&gt;Zero or One, not Fault Lines - Is AI Arrogant, Ignorant, or Does It Simply Know Better?&lt;/a&gt;. If an agent ignores our preferred architecture or engineering practice, the interesting question is whether the agent behaved badly or whether we failed to make that practice explicit, discoverable and enforceable.&lt;/p&gt;
+&lt;p&gt;Our opportunity is therefore bigger than writing better documentation. We need to progressively turn our guardrails into versioned, reusable and machine-consumable engineering assets that humans and agents can understand and apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Good guardrails are not the enemy of autonomy. They are what make responsible autonomy possible.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;But faster production creates another problem and shifts the bottleneck in the engineering process we need to prepare for now. 
+Imagine an engineering system where agents can turn requirements into proposed implementations, code and tests in minutes. The queue for producing software becomes dramatically faster, but software still needs to be understood, verified and validated before we can responsibly trust it. The bottleneck therefore moves.&lt;/p&gt;
+&lt;p&gt;Today we often worry about the speed at which engineering teams can produce changes. Tomorrow we may worry far more about the speed at which humans can responsibly review and understand them.&lt;/p&gt;
+&lt;p&gt;Pull request reviews are an obvious fault line. Agents could produce changes considerably faster than people can meaningfully review them. Humans are likely, although not definitely, to become overwhelmed by the volume and complexity of generated code. If that happens, the danger is that pull request approval gradually becomes a procedural checkpoint rather than genuine engineering assurance. 
+That would be exactly the wrong outcome.&lt;/p&gt;
+&lt;h1&gt;Verification and validation become more important, not less.&lt;/h1&gt;
+&lt;p&gt;Passing automated tests is valuable, but it does not prove that we built the right thing. Generated code can compile successfully, satisfy its tests and still misunderstand the requirement, deliver the wrong feature, violate an architectural guardrail, introduce security exposure or create an unintended consequence elsewhere.&lt;/p&gt;
+&lt;p&gt;We therefore need to distinguish two questions throughout the Agentic SDLC:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Verification&lt;/strong&gt; - Did we build the solution right? Does the implementation satisfy our engineering, security, quality and architectural expectations? Is there sufficient evidence to trust the change?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Validation&lt;/strong&gt; - Did we build the right solution? Can we trace the implementation back to the requirements? Does it deliver the expected features and stakeholder outcome? Did the agent solve the problem we actually asked it to solve?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This cannot rely indefinitely on humans manually reading every line of increasingly machine-generated code. That model will struggle to scale. We need to explore independent validation, automated evidence, requirements traceability, security scanning, architectural conformance and agent-assisted review alongside traditional human pull request review.&lt;/p&gt;
+&lt;p&gt;The goal is not less scrutiny because artificial intelligence created the code. It is stronger, more scalable assurance because artificial intelligence can create so much more of it.&lt;/p&gt;
+&lt;h1&gt;Autonomy must be earned&lt;/h1&gt;
+&lt;p&gt;This gives us a practical principle for increasing agent autonomy. Authority should be deliberately delegated, bounded and supported by evidence, with clear stop conditions and escalation paths when an agent reaches the edge of its authority. As our confidence and evidence improve, humans should not need to approve every low-risk action forever. That would simply create a very expensive automation platform surrounded by human bottlenecks. Instead, we should progressively automate verification and validation where we have sufficient evidence and retain meaningful human judgement where consequence, ambiguity or risk warrants it.&lt;/p&gt;
+&lt;p&gt;The objective is therefore not maximum autonomy, it is appropriate autonomy backed by evidence, and regardless of how sophisticated agents become, who performs the verification, or how much of the SDLC eventually becomes autonomous:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Accountability never transfers to the agent.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1&gt;Our first step&lt;/h1&gt;
+&lt;p&gt;Our opportunity is intentionally foundational: &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;codify priority engineering guardrails, &lt;/li&gt;
+&lt;li&gt;refine human and agent personas, &lt;/li&gt;
+&lt;li&gt;explore how those guardrails can be packaged and reused, &lt;/li&gt;
+&lt;li&gt;and prove the model through bounded experiments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We also need to start exploring the verification and validation model now. If agentic engineering succeeds at accelerating software creation, assurance cannot be an afterthought. There is little value in generating software ten times faster if we create a review queue that humans cannot responsibly understand or validate. This is where the people foundation and guardrail foundation come together. We future-proof our people so they can work effectively in a very different engineering system, while creating the engineering guardrails, evidence and assurance mechanisms needed to increase agent autonomy responsibly.&lt;/p&gt;
+&lt;h1&gt;The future should excite us&lt;/h1&gt;
+&lt;p&gt;I am enormously excited about where this journey could take us. There will be things agents can do twelve months from now that appear ambitious today. Existing engineering roles will evolve, new ones will emerge, and some activities we currently take for granted may disappear entirely. We cannot predict the final shape of the Agentic SDLC today, and we should not pretend that we can. What we can do is create an environment where we can experiment safely, learn quickly, verify rigorously and increase autonomy responsibly.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Future-proof the people.&lt;/li&gt;
+&lt;li&gt;Protect and evolve what works.&lt;/li&gt;
+&lt;li&gt;Codify the guardrails.&lt;/li&gt;
+&lt;li&gt;Verify and validate the outcomes.&lt;/li&gt;
+&lt;li&gt;Increase autonomy as the evidence allows.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The future of engineering is not simply about how quickly agents can create. It is about how confidently humans and agents can create the right things together.&lt;/p&gt;
+&lt;p&gt;And throughout that radically different future, our North Star remains unchanged as we roll up our sleeves for subsequent steps to collaboratively experiment, listen to vendor recommendations, and continuously refine our approach:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Accountability never transfers to the agent.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;p&gt;Visualised courtesy of &lt;img alt="Agent Ubuntu" src="../images/agent-ubuntu-mini.png"&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;img alt="AI Adventure Day 1 - Guardrails First Autonomy Second" src="../images/ai-adventure-guardrails-first-autonomy-second-1.png"&gt; &lt;/p&gt;
+&lt;/blockquote&gt;</content><category term="Posts"></category><category term="ai"></category><category term="engineering"></category><category term="journal"></category></entry><entry><title>Zero or One, not Fault Lines - Is AI Arrogant, Ignorant, or Does It Simply Know Better?</title><link href="https://wsbctechnicalblog.github.io/zero-or-one-not-fault-lines-ai-arrogance.html" rel="alternate"></link><published>2026-11-20T00:00:00-08:00</published><updated>2026-11-20T00:00:00-08:00</updated><author><name>Willy-Peter Schaub</name></author><id>tag:wsbctechnicalblog.github.io,2026-11-20:/zero-or-one-not-fault-lines-ai-arrogance.html</id><summary type="html">&lt;p&gt;My months-long battle with contractions, Agent Ubuntu, an unfortunately timed Microsoft 365 outage, and a growing question about how much we should trust our AI colleagues.&lt;/p&gt;</summary><content type="html">&lt;p&gt;For months, I have been fighting a battle with Microsoft 365 Copilot.&lt;/p&gt;
 &lt;p&gt;Not about hallucinations. Not about Agentic Software Development Life Cycle guardrails. Not about autonomous agents running amok.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;img alt="Zero or One, not Fault Lines Journal" src="../images/zero-or-one-not-fault-lines-introduction-to-the-journal-0.png"&gt; &lt;/p&gt;
@@ -5497,228 +5580,4 @@ One of our future aspirations is to standardize the &lt;code&gt;cd.yml&lt;/code&
 &lt;p&gt;For more insight and an in-depth journal of our open-source v2 blueprint adventure, see &lt;a href="https://wsbctechnicalblog.github.io/announcement-ci-cd-cookbook.html"&gt;Continuous Integration and Delivery Pipelines Cookbook&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="Cover" src="/images/announcement-ci-cd-cookbook-1-small.png"&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;What else can/should/must we consider as part of our blueprints? Thoughts?&lt;/p&gt;</content><category term="Posts"></category><category term="azure-devops"></category><category term="pipelines"></category><category term="engineering"></category></entry><entry><title>Fixing empty Closed Date fields in work items (Part 2)</title><link href="https://wsbctechnicalblog.github.io/azure-devops-empty-closed-date-field-fix.html" rel="alternate"></link><published>2025-06-25T00:00:00-07:00</published><updated>2025-06-25T00:00:00-07:00</updated><author><name>Willy-Peter Schaub</name></author><id>tag:wsbctechnicalblog.github.io,2025-06-25:/azure-devops-empty-closed-date-field-fix.html</id><summary type="html">&lt;p&gt;Now that we know what the issue is, how do we resolve it?&lt;/p&gt;</summary><content type="html">&lt;p&gt;As outlined in &lt;a href="/azure-devops-empty-closed-date-field.html"&gt;Why is the Closed Date field empty in my work items?&lt;/a&gt;, you may have encountered closed work items missing a &lt;code&gt;Closed Date&lt;/code&gt;. Microsoft acknowledged this long-standing Azure DevOps bug, where custom work item types were not configured to populate the Closed Date field by default, but has never issued a fix.&lt;/p&gt;
-&lt;p&gt;Fortunately, our own Azure DevOps and PowerShell expert, Daniel Broderick, developed a script that allowed us to efficiently correct hundreds of affected work items. This proactive solution saved us from hours of tedious manual remediation and ensured data integrity across our boards.&lt;/p&gt;
-&lt;p&gt;We share it here for you to review and potentially help you &lt;code&gt;automate the mundane&lt;/code&gt; and cleanup your work items.&lt;/p&gt;
-&lt;hr&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Script update-workitem-closing-date.ps1
-Developed by Daniel Broderick
-&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="c1"&gt;#&lt;/span&gt;
-    &lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;DESCRIPTION&lt;/span&gt;
-        &lt;span class="n"&gt;Update&lt;/span&gt; &lt;span class="n"&gt;the&lt;/span&gt; &lt;span class="n"&gt;workitem&lt;/span&gt; &lt;span class="n"&gt;closing&lt;/span&gt; &lt;span class="n"&gt;date&lt;/span&gt; &lt;span class="k"&gt;for&lt;/span&gt; &lt;span class="n"&gt;the&lt;/span&gt; &lt;span class="n"&gt;microsoft&lt;/span&gt; &lt;span class="n"&gt;but&lt;/span&gt; &lt;span class="n"&gt;where&lt;/span&gt; &lt;span class="n"&gt;its&lt;/span&gt; &lt;span class="n"&gt;closed&lt;/span&gt; &lt;span class="n"&gt;but&lt;/span&gt; &lt;span class="n"&gt;does&lt;/span&gt; &lt;span class="ow"&gt;not&lt;/span&gt; &lt;span class="n"&gt;show&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;
-        &lt;span class="n"&gt;Finds&lt;/span&gt; &lt;span class="n"&gt;work&lt;/span&gt; &lt;span class="n"&gt;items&lt;/span&gt; &lt;span class="k"&gt;with&lt;/span&gt; &lt;span class="n"&gt;no&lt;/span&gt; &lt;span class="n"&gt;closed&lt;/span&gt; &lt;span class="n"&gt;date&lt;/span&gt; &lt;span class="n"&gt;but&lt;/span&gt; &lt;span class="n"&gt;are&lt;/span&gt; &lt;span class="n"&gt;closed&lt;/span&gt; &lt;span class="n"&gt;of&lt;/span&gt; &lt;span class="nb"&gt;type&lt;/span&gt; &lt;span class="n"&gt;Technical&lt;/span&gt; &lt;span class="n"&gt;Debt&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;
-
-&lt;span class="c1"&gt;#&amp;gt;&lt;/span&gt;
-
-&lt;span class="c1"&gt;#region params&lt;/span&gt;
-&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;CmdletBinding&lt;/span&gt;&lt;span class="p"&gt;()]&lt;/span&gt;
-&lt;span class="n"&gt;param&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;
-  &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;Parameter&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;Mandatory&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;false&lt;/span&gt;&lt;span class="p"&gt;)]&lt;/span&gt;
-  &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;String&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
-  &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Organisation&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;&amp;lt;YOUR-ORG&amp;gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-  &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;Parameter&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;Mandatory&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;false&lt;/span&gt;&lt;span class="p"&gt;)]&lt;/span&gt;
-  &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;String&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
-  &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PAT&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;pat&lt;/span&gt;
-&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="c1"&gt;#endregion params&lt;/span&gt;
-
-
-&lt;span class="c1"&gt;#region import variables&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;FileName&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;bootstrap.ps1&amp;#39;&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;FoundFlag&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;false&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;Split&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Parent&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;MyInvocation&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;MyCommand&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Definition&lt;/span&gt;
-
-&lt;span class="n"&gt;do&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt;
-  &lt;span class="k"&gt;try&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt;
-    &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;Test&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$Path\$FileName&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt;
-      &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;FoundFlag&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;true&lt;/span&gt;
-      &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;Bootstrapping&amp;quot;&lt;/span&gt;
-      &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Output&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;Bootstrap found importing modules&amp;quot;&lt;/span&gt;
-      &lt;span class="o"&gt;.&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$Path\$FileName&amp;quot;&lt;/span&gt;
-    &lt;span class="p"&gt;}&lt;/span&gt;
-    &lt;span class="k"&gt;else&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt;
-      &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;Split&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Parent&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt;
-      &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;Path $Path\$FileName Not found&amp;quot;&lt;/span&gt;
-    &lt;span class="p"&gt;}&lt;/span&gt;
-  &lt;span class="p"&gt;}&lt;/span&gt;
-  &lt;span class="n"&gt;catch&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;_&lt;/span&gt; 
-    &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;Bootstrap Not found exiting&amp;quot;&lt;/span&gt;
-    &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Output&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$FileName Not found bootstrap cannot load modules - exiting&amp;quot;&lt;/span&gt;
-    &lt;span class="n"&gt;exit&lt;/span&gt; &lt;span class="c1"&gt;# variables not found  &lt;/span&gt;
-  &lt;span class="p"&gt;}&lt;/span&gt;
-
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="n"&gt;Until&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;FoundFlag&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;eq&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;true&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="c1"&gt;#endregion import variables&lt;/span&gt;
-
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;ProjectName&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;zDEPRECATE - Cloud-WLT&amp;#39;&lt;/span&gt;
-&lt;span class="n"&gt;Set&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;DevOpsScriptVariables&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;DevOpsOrganisation&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Organisation&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;DevOpsProject&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$ProjectName&amp;quot;&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;PAT&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PAT&lt;/span&gt;
-
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;TicketsUpdatedArray&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="o"&gt;@&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;UpdatedArray&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="o"&gt;@&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;FailedArray&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="o"&gt;@&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;TimeStamp&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;Get&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Date&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Format&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;yyyy-MM-dd HHmm&amp;quot;&lt;/span&gt;
-&lt;span class="c1"&gt;#region work item dates&lt;/span&gt;
-
-
-&lt;span class="c1"&gt;#region query&lt;/span&gt;
-&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;JSONQuery&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;{&amp;quot;query&amp;quot;: &amp;quot;select * from &lt;/span&gt;
-                                &lt;span class="n"&gt;WorkItems&lt;/span&gt;
-                                &lt;span class="n"&gt;where&lt;/span&gt; 
-                                &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;System&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;TeamProject&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;&amp;#39;&lt;/span&gt;&lt;span class="n"&gt;zDEPRECATE&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt; &lt;span class="n"&gt;Cloud&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;WLT&lt;/span&gt;&lt;span class="s1"&gt;&amp;#39;&amp;#39;&lt;/span&gt;
-                                &lt;span class="ow"&gt;and&lt;/span&gt; &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;Microsoft&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;VSTS&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Common&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ClosedDate&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;&amp;#39;&amp;#39;&amp;#39;&lt;/span&gt;
-&lt;span class="s1"&gt;                                and [System.WorkItemType] = &amp;#39;&amp;#39;Technical Debt&amp;#39;&amp;#39; &lt;/span&gt;
-&lt;span class="s1"&gt;                                and [System.State] = &amp;#39;&amp;#39;Closed&amp;#39;&amp;#39;&lt;/span&gt;
-&lt;span class="s1"&gt;                                ORDER BY [id]&lt;/span&gt;
-&lt;span class="s1"&gt;                                &amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;                    }&amp;#39;&lt;/span&gt;
-
-&lt;span class="s1"&gt;$QueryID = &amp;#39;484dc53f-813b-43ca-a567-8474dc8aa470&amp;#39; # get results by Saved Query ID&lt;/span&gt;
-&lt;span class="s1"&gt;#endregion query&lt;/span&gt;
-
-&lt;span class="s1"&gt;#region get workitems from query&lt;/span&gt;
-&lt;span class="s1"&gt;#$Result = Get-DevOpsWorkItemByWIQLQuery -JSONQuery $JSONQuery -Organisation $Organisation -ProjectName $ProjectName&lt;/span&gt;
-
-&lt;span class="s1"&gt;$Result = Get-DevOpsWorkItemByWIQLQuery -QueryID $QueryID -Organisation $Organisation -ProjectName $ProjectName&lt;/span&gt;
-
-&lt;span class="s1"&gt;#endregion get workitems from query&lt;/span&gt;
-
-&lt;span class="s1"&gt;#region iterate and update&lt;/span&gt;
-&lt;span class="s1"&gt;Write-Host &amp;quot; Found $(($Result.workItems).count) tickets with no closed date and are in a closed state&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;foreach ($Ticket In $Result.workItems.id) {&lt;/span&gt;
-&lt;span class="s1"&gt;  $TicketObject = Get-DevOpsWorkItemByID -Organisation $Organisation -ProjectName $ProjectName -WorkItemID $Ticket&lt;/span&gt;
-
-
-&lt;span class="s1"&gt;  #region get work item updates to find the actual closed date&lt;/span&gt;
-&lt;span class="s1"&gt;  $WorkItemUpdates = Get-DevOpsWorkItemUpdatesByID -Organisation $Organisation -ProjectName $ProjectName -WorkItemID $Ticket&lt;/span&gt;
-
-&lt;span class="s1"&gt;  $WorkItemUpdateWithClosedDate = $WorkItemUpdates.fields | sort-object id  | Where-Object {$_.&amp;quot;System.Reason&amp;quot;.newValue -eq &amp;#39;Moved to state Closed&amp;#39; }&lt;/span&gt;
-&lt;span class="s1"&gt;  $DateToClose = $WorkItemUpdateWithClosedDate.&amp;quot;System.ChangedDate&amp;quot;.newValue&lt;/span&gt;
-&lt;span class="s1"&gt;  #endregion get work item updates to find the actual closed date&lt;/span&gt;
-
-&lt;span class="s1"&gt;  $TicketsUpdatedArray += $TicketObject&lt;/span&gt;
-&lt;span class="s1"&gt;  $TicketObject.fields&lt;/span&gt;
-
-&lt;span class="s1"&gt;  $FieldsToUpdate = @(&lt;/span&gt;
-&lt;span class="s1"&gt;    @{&lt;/span&gt;
-&lt;span class="s1"&gt;      path  = &amp;quot;/fields/Microsoft.VSTS.Common.ClosedDate&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;      value = &amp;quot;$DateToClose&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;    }&lt;/span&gt;
-&lt;span class="s1"&gt;  )&lt;/span&gt;
-&lt;span class="s1"&gt;  Write-Host &amp;quot;Update ticket $Ticket closed date to with date $DateToClose&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;  $FieldsToUpdate&lt;/span&gt;
-&lt;span class="s1"&gt;  start-sleep -Milliseconds 300&lt;/span&gt;
-&lt;span class="s1"&gt;  try {&lt;/span&gt;
-&lt;span class="s1"&gt;    $UpdatedResult = Update-DevOpsWorkItem -Organisation $Organisation  -WorkItemId $Ticket -FieldsToUpdate $FieldsToUpdate&lt;/span&gt;
-&lt;span class="s1"&gt;    Write-Host &amp;quot; Updated ticket&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;    $UpdatedResult.fields&lt;/span&gt;
-&lt;span class="s1"&gt;    $UpdatedArray += $UpdatedResult&lt;/span&gt;
-&lt;span class="s1"&gt;  }&lt;/span&gt;
-&lt;span class="s1"&gt;  catch {&lt;/span&gt;
-&lt;span class="s1"&gt;    $FailedArray += $TicketObject&lt;/span&gt;
-&lt;span class="s1"&gt;  }&lt;/span&gt;
-
-&lt;span class="s1"&gt;}&lt;/span&gt;
-&lt;span class="s1"&gt;#endregion iterate and update&lt;/span&gt;
-
-&lt;span class="s1"&gt;#endregion work item dates&lt;/span&gt;
-
-&lt;span class="s1"&gt;#region save files&lt;/span&gt;
-&lt;span class="s1"&gt;$UpdatedArray | ConvertTo-Json -Depth 100 | Out-File -FilePath &amp;quot;$Home\Downloads\UpdatedWorkItems$($TimeStamp).json&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;$TicketsUpdatedArray | ConvertTo-Json -Depth 100 | Out-File -FilePath &amp;quot;$Home\Downloads\TicketsOriginalData$($TimeStamp).json&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;$UpdatedArray | ConvertTo-CSV -noTypeInformation -UseQuotes Always | Out-File -FilePath &amp;quot;$Home\Downloads\UpdatedWorkItems$($TimeStamp).csv&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;$TicketsUpdatedArray | ConvertTo-CSV -noTypeInformation -UseQuotes Always | Out-File -FilePath &amp;quot;$Home\Downloads\TicketsOriginalData$($TimeStamp).csv&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;# output failed array - usually fields missing&lt;/span&gt;
-&lt;span class="s1"&gt;$FailedArray | ConvertTo-CSV -noTypeInformation -UseQuotes Always | Out-File -FilePath &amp;quot;$Home\Downloads\FailedWorkItemsUpdate$($TimeStamp).csv&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;$FailedArray | ConvertTo-Json -Depth 100 | Out-File -FilePath &amp;quot;$Home\Downloads\FailedWorkItemsUpdate$($TimeStamp).json&amp;quot;&lt;/span&gt;
-&lt;span class="s1"&gt;#endregion save files&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;hr&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Script bootstrap.ps1
-Developed by Daniel Broderick
-&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="c1"&gt;#  &lt;/span&gt;
-    &lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;DESCRIPTION&lt;/span&gt;
-        &lt;span class="n"&gt;A&lt;/span&gt; &lt;span class="n"&gt;powershell&lt;/span&gt; &lt;span class="n"&gt;script&lt;/span&gt; &lt;span class="n"&gt;to&lt;/span&gt; &lt;span class="n"&gt;bootstrap&lt;/span&gt; &lt;span class="n"&gt;variables&lt;/span&gt; &lt;span class="ow"&gt;and&lt;/span&gt; &lt;span class="n"&gt;modules&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;
-
-        &lt;span class="n"&gt;This&lt;/span&gt; &lt;span class="n"&gt;script&lt;/span&gt; &lt;span class="n"&gt;will&lt;/span&gt; &lt;span class="n"&gt;dyncamically&lt;/span&gt; &lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="nn"&gt;any&lt;/span&gt; &lt;span class="n"&gt;modules&lt;/span&gt; &lt;span class="ow"&gt;in&lt;/span&gt; &lt;span class="n"&gt;the&lt;/span&gt; &lt;span class="n"&gt;libary&lt;/span&gt;\&lt;span class="n"&gt;powershell&lt;/span&gt; &lt;span class="n"&gt;folders&lt;/span&gt;
-
-        &lt;span class="n"&gt;Other&lt;/span&gt; &lt;span class="n"&gt;paths&lt;/span&gt; &lt;span class="n"&gt;can&lt;/span&gt; &lt;span class="n"&gt;be&lt;/span&gt; &lt;span class="n"&gt;added&lt;/span&gt; &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="n"&gt;required&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt; 
-
-        &lt;span class="n"&gt;Any&lt;/span&gt; &lt;span class="n"&gt;new&lt;/span&gt; &lt;span class="n"&gt;modules&lt;/span&gt; &lt;span class="n"&gt;can&lt;/span&gt; &lt;span class="n"&gt;be&lt;/span&gt; &lt;span class="n"&gt;simply&lt;/span&gt; &lt;span class="n"&gt;added&lt;/span&gt; &lt;span class="ow"&gt;and&lt;/span&gt; &lt;span class="n"&gt;the&lt;/span&gt; &lt;span class="n"&gt;bootstrap&lt;/span&gt; &lt;span class="n"&gt;will&lt;/span&gt; &lt;span class="n"&gt;dyncamically&lt;/span&gt; &lt;span class="n"&gt;load&lt;/span&gt; &lt;span class="n"&gt;them&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;
-
-        &lt;span class="n"&gt;Use&lt;/span&gt; &lt;span class="n"&gt;the&lt;/span&gt; &lt;span class="n"&gt;import&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;module&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ps1&lt;/span&gt; &lt;span class="n"&gt;header&lt;/span&gt; &lt;span class="ow"&gt;in&lt;/span&gt; &lt;span class="n"&gt;your&lt;/span&gt; &lt;span class="n"&gt;scripts&lt;/span&gt; &lt;span class="n"&gt;to&lt;/span&gt; &lt;span class="n"&gt;dyncamically&lt;/span&gt; &lt;span class="n"&gt;call&lt;/span&gt; &lt;span class="n"&gt;this&lt;/span&gt; &lt;span class="n"&gt;bootstrap&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;
-&lt;span class="c1"&gt;#&amp;gt;&lt;/span&gt;
-
-&lt;span class="k"&gt;try&lt;/span&gt;
-&lt;span class="p"&gt;{&lt;/span&gt;
-    &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$($MyInvocation.MyCommand): Bootstrapping all variables&amp;quot;&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="k"&gt;global&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;RootScriptPath&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;Split&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Parent&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;MyInvocation&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;MyCommand&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Definition&lt;/span&gt; &lt;span class="c1"&gt;# Dymanically get Path of script -  # decleared a global for the GUI application &lt;/span&gt;
-
-    &lt;span class="c1"&gt;# add environment variable, this will only be present during script run&lt;/span&gt;
-    &lt;span class="c1"&gt;# creating an env variable will make it available in jobs - makes the scope more universal&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;RootScriptPath&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;RootScriptPath&lt;/span&gt; 
-
-
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;FileTimeStamp&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;get&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;date&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Format&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;ddMMyyyy-HHmm&amp;quot;&lt;/span&gt; &lt;span class="c1"&gt;# used in many scripts for time stamping saved files&lt;/span&gt;
-
-    &lt;span class="c1"&gt;#region Paths&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;LibraryPath&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$RootScriptPath\Library&amp;quot;&lt;/span&gt;  
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;ModulePath&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$LibraryPath\Modules&amp;quot;&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PowershellModules&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$ModulePath\Powershell&amp;quot;&lt;/span&gt;
-    &lt;span class="c1"&gt;#endregion Paths&lt;/span&gt;
-
-
-    &lt;span class="c1"&gt;#region regex for naming conventions&lt;/span&gt;
-    &lt;span class="c1"&gt;# https://wcbbc.sharepoint.com/:w:/s/AzureDevOpsIAWorkgroups/ETGFzaWXGKVEgBPG0lgUJYgBepMwBwOhmNpETORxO4sQdw?e=6OuW7B&lt;/span&gt;
-    &lt;span class="c1"&gt;# To use example $Hotfix -match $BranchNamingConventionRegex&lt;/span&gt;
-
-
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;RepoNamingConventionRegex&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;([a-z]{1,50})\.([a-z0-9-]{1,50})\.([a-z0-9-]{1,50})\.([a-z0-9-]{1,50})&amp;#39;&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;BranchNamingConventionRegex&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;([a-z]+)(\/)([0-9])([\.0-9])([0-9a-z-]+)&amp;#39;&lt;/span&gt;
-    &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;ClassicReleaseNamingConventionRegex&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s1"&gt;&amp;#39;([a-z]{1,50})\.([a-z0-9-]{1,50})\.([a-z0-9-]{1,50})&amp;#39;&lt;/span&gt;
-
-    &lt;span class="c1"&gt;#endregion regex for naming conventions&lt;/span&gt;
-
-    &lt;span class="c1"&gt;#region set variable preferences&lt;/span&gt;
-    &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;SetDebugPreference&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-    &lt;span class="p"&gt;{&lt;/span&gt;
-        &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Global&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;DebugPreference&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;SetDebugPreference&lt;/span&gt;
-    &lt;span class="p"&gt;}&lt;/span&gt;
-
-    &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;SetVerbosePreference&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-    &lt;span class="p"&gt;{&lt;/span&gt;
-        &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;Global&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;VerbosePreference&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;SetVerbosePreference&lt;/span&gt;
-    &lt;span class="p"&gt;}&lt;/span&gt;
-
-    &lt;span class="c1"&gt;#endregion set variable preferences&lt;/span&gt;
-
-    &lt;span class="c1"&gt;#region import modules and ps1 functions&lt;/span&gt;
-    &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="ow"&gt;not&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;PSModulePath&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;like&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;*$PowershellModules*&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
-    &lt;span class="p"&gt;{&lt;/span&gt;
-        &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$($MyInvocation.MyCommand): Setting module Path environment variable - adding $PowershellModules&amp;quot;&lt;/span&gt;
-        &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;PSModulePath&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="n"&gt;PSModulePath&lt;/span&gt; &lt;span class="o"&gt;+&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;;&amp;quot;&lt;/span&gt; &lt;span class="o"&gt;+&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PowershellModules&lt;/span&gt;
-    &lt;span class="p"&gt;}&lt;/span&gt;
-
-    &lt;span class="n"&gt;foreach&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PowershellModuleFile&lt;/span&gt;  &lt;span class="ow"&gt;in&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;Get&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;ChildItem&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Recurse&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Path&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PowershellModules&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Include&lt;/span&gt; &lt;span class="o"&gt;*.&lt;/span&gt;&lt;span class="n"&gt;psm1&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="o"&gt;*.&lt;/span&gt;&lt;span class="n"&gt;psd1&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;FullName&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-    &lt;span class="p"&gt;{&lt;/span&gt;
-        &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$($MyInvocation.MyCommand): Importing module $PowershellModuleFile&amp;quot;&lt;/span&gt;
-        &lt;span class="n"&gt;Import&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Module&lt;/span&gt; &lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="n"&gt;PowershellModuleFile&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Force&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;NoClobber&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;ErrorAction&lt;/span&gt; &lt;span class="n"&gt;SilentlyContinue&lt;/span&gt;
-    &lt;span class="p"&gt;}&lt;/span&gt;   
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="n"&gt;catch&lt;/span&gt;
-&lt;span class="p"&gt;{&lt;/span&gt;
-
-    &lt;span class="n"&gt;Write&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;Error&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;$($MyInvocation.MyCommand): Error bootstrapping variables - $($_.Exception)&amp;quot;&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;hr&gt;
-&lt;p&gt;Enjoy!&lt;/p&gt;</content><category term="Posts"></category><category term="azure-devops"></category></entry></feed>
+&lt;p&gt;What else can/should/must we consider as part of our blueprints? Thoughts?&lt;/p&gt;</content><category term="Posts"></category><category term="azure-devops"></category><category term="pipelines"></category><category term="engineering"></category></entry></feed>
