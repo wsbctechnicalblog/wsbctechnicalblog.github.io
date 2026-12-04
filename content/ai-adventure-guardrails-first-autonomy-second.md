@@ -1,5 +1,5 @@
 Title: AI Adventure Day 1 - Guardrails First Autonomy Second
-Date: 2026-11-TBD
+Date: 2026-12-04
 Category: Posts 
 Tags: ai, engineering, journal
 Slug: ai-adventure-guardrails-first-autonomy-second
