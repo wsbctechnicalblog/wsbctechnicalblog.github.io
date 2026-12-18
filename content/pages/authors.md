@@ -86,6 +86,16 @@ Read Daniel's posts [here](/author/daniel-broderick.html).
 
 ---
 
+## John Alvarado
+
+![John Alvarado](../images/john-alvarado.png)
+
+John, known as “Reed Richards”, is an AI software engineer and relentless learner. His experience stretches from embedded systems and field-programmable gate array hardware to deep learning, cloud platforms, and enterprise software. He has developed artificial intelligence agents, browser automation, and production-facing Microsoft Azure services, always with an eye towards responsible adoption and reusable engineering value. [LinkedIn](https://www.linkedin.com/in/johnfalvarado/).
+
+Read John's posts [here](../author/john-alvarado.html).
+
+---
+
 ## Kevin Schwantje
 
 ![Kevin Schwantje](../images/Kevin-mug.jpeg)
@@ -152,6 +162,16 @@ Read Shay's posts [here](../author/shay-vannery.html).
 
 ---
 
+## Sanjana Mishra
+
+![Sanjana Mishra](../images/sanjana-mishra.png)
+
+Sanjana, known as “Shuri – Black Panther”, is an engineer focused on AI-enabled engineering, agentic workflows, and the practical application of artificial intelligence across the software development lifecycle. She contributes to developer enablement by simplifying complex ideas, exploring new ways of working, and helping teams adopt artificial intelligence responsibly to improve the developer experience and everyday engineering practices.
+
+Read Sanjana's posts [here](../author/sanjana-mishra.html).
+
+---
+    
 ## Vikas Jawa
 
 ![Vikas Jawa](../images/Vikas.jpg)
