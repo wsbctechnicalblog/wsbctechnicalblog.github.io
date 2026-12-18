@@ -91,6 +91,10 @@ The proposed architecture distributes reviewed policy and context from protected
 
 Our first practical activities establish the authoritative source for engineering governance.
 
+> *Figure 1: Establishing the authoritative source for engineering governance.*
+>
+>![Cover](/images/ai-ghe-adventure-day-1-1.png)
+
 ### Exercise 2.1: Create `platform-ai-sdlc-guardrails`
 
 #### 🔎 WHAT are we looking at?
