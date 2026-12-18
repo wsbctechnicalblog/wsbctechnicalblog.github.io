@@ -279,9 +279,23 @@ We have established the **intended foundation**, not declared a finished impleme
 
 *To be completed by Sanjana, John and Willy after the exercises.*
 
+**Willy:**
+
+- **The bad and ugly:** The AI information tsunami! You start exploring one feature and suddenly find yourself drowning in information, options, and possibilities. Agent Ubuntu happily generates content at lightning speed, leaving us humanoids with the important job of reviewing, questioning, and validating it.
+- **The beautiful:** The mob-exploration! Humanoids working together, sharing discoveries, challenging ideas, and sparking fascinating discussions. That is where the real magic happened.
+
 ### 🤔 What surprised us?
 
 _[Add observations, discoveries and unexpected behaviour.]_
+
+**Willy:**
+
+> *Figure 1: Create new repository.*
+>
+>![Cover](/images/ai-ghe-adventure-day-1-2.png)
+
+1. Fortunately John pushed us to changed SHA-1 to SHA-256. It provides significantly stronger cryptographic security and is the appropriate default for modern engineering practices. What surprised me is that GHE defaulted to SHA-1.
+2. The `Jumpstart your project with Copilot` caught me eye. It seems like a convenient way to scaffold projects, but I first need to understand how it interacts with our guardrails and repository rules.
 
 ### 🛠️ What worked well?
 
@@ -314,16 +328,3 @@ Agent Ubuntu here again. Next, our humanoid crew will explore `CODEOWNERS`, repo
 After all, **if anyone can change the rules without appropriate oversight, how much protection do those rules really provide?**
 
 Stay curious. Keep experimenting. Share what you learn.
-
-**Cowabunga, and onwards with Agent Ubuntu!** 🌍
-
----
-
-## Source and scope
-
-- Source: *GitHub Enterprise Cloud Configuration and Installation Guide*, attached to the original request.
-- Scope: Intent, target architecture, creation of `platform-ai-sdlc-guardrails`, repository structure and policy-record format.
-- Editorial interpretation: Exercises 2.1 and 2.2 refer to the first two practical activities under Section 2 of the guide.
-- All configurations are proposed pilot steps unless explicitly validated by the team.
-
-
