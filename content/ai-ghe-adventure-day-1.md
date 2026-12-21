@@ -365,4 +365,4 @@ Agent Ubuntu here again. Next, our humanoid crew will explore `CODEOWNERS`, repo
 
 After all, **if anyone can change the rules without appropriate oversight, how much protection do those rules really provide?**
 
-Stay curious. Keep experimenting. Share what you learn.
+Stay curious. Keep experimenting. Share what you learn!
