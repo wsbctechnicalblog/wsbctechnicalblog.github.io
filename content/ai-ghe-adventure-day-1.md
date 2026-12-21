@@ -1,4 +1,4 @@
-Title: GitHub Enterprise Adventures: Guardrails Before Autonomy!
+Title: GitHub Enterprise Adventures: Guardrails Before Autonomy! PoC-Day 1
 Date: 2026-12-21
 Category: Posts 
 Tags: ai, github-enterprise, engineering
