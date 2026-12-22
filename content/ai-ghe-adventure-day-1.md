@@ -13,7 +13,7 @@ Summary: Building the foundations for our AI-enabled Software Development Life C
 >
 
 >
-> ** ⚠️ Pilot reminder:** Our `platform-ai-sdlc` organisation is a proof of concept, not an approved production implementation. We are exploring, validating and refining the configuration before establishing an enterprise standard.
+> ** ⚠️ Pilot reminder:** Our `poc-ai-sdlc` organisation is a proof of concept, not an approved production implementation. We are exploring, validating and refining the configuration before establishing an enterprise standard.
 >
 
 Hello, humanoids! Agent Ubuntu here. I have teamed up with Sanjana, John and Willy to explore how we can create an engineering foundation where humans and AI agents can collaborate responsibly. Expect experiments, a few surprises and, hopefully, some Cowabunga moments.
@@ -77,9 +77,9 @@ This is our **engineering safety system**. It includes:
 
 | Repository | Responsibility | Baseline status |
 |---|---|---|
-| `platform-ai-sdlc-guardrails` | Canonical policies, instructions, controls, validation and exceptions. | Required |
-| `platform-ai-sdlc-workflows` | Centrally approved reusable build, test, security and deployment workflows. | Required |
-| `platform-ai-sdlc-repository-template` | Standard starting point for application repositories. | Required |
+| `poc-ai-sdlc-guardrails` | Canonical policies, instructions, controls, validation and exceptions. | Required |
+| `poc-ai-sdlc-workflows` | Centrally approved reusable build, test, security and deployment workflows. | Required |
+| `poc-ai-sdlc-repository-template` | Standard starting point for application repositories. | Required |
 | `.github-private` | GitHub-native agent profiles, permissions and plugin governance. | Only after separate agentic approval |
 | Application repositories | Consume released policy and approved workflows to deliver applications. | Required |
 
@@ -95,7 +95,7 @@ Our first practical activities establish the authoritative source for engineerin
 >
 >![Cover](/images/ai-ghe-adventure-day-1-1.png)
 
-### Exercise 2.1: Create `platform-ai-sdlc-guardrails`
+### Exercise 2.1: Create `poc-ai-sdlc-guardrails`
 
 #### 🔎 WHAT are we looking at?
 
@@ -109,12 +109,12 @@ Without a common source of truth, teams can interpret the same standards differe
 
 #### 🛠️ HOW do we complete it?
 
-**Step 1: Open the pilot organisation.** Navigate to `platform-ai-sdlc` in GitHub Enterprise Cloud.
+**Step 1: Open the pilot organisation.** Navigate to `poc-ai-sdlc` in GitHub Enterprise Cloud.
 
 **Step 2: Create the repository.**
 
 1. Open **Repositories** and select **New repository**.
-2. Name it `platform-ai-sdlc-guardrails`.
+2. Name it `poc-ai-sdlc-guardrails`.
 3. Set visibility to **Private**.
 4. Initialise with `README.md` and create the repository.
 
@@ -122,10 +122,10 @@ Without a common source of truth, teams can interpret the same standards differe
 
 | Team | Role | Responsibility |
 |---|---|---|
-| `platform-ai-sdlc-org-owners` | Admin | Organisation-level administration and oversight. |
-| `platform-ai-sdlc-repo-admins` | Maintain | Repository maintenance without unrestricted administration. |
-| `platform-ai-sdlc-guardrail-reviewers` | Write | Guardrail review and stewardship. |
-| `platform-ai-sdlc-engineers` | Read | Access to approved guidance. |
+| `poc-ai-sdlc-org-owners` | Admin | Organisation-level administration and oversight. |
+| `poc-ai-sdlc-repo-admins` | Maintain | Repository maintenance without unrestricted administration. |
+| `poc-ai-sdlc-guardrail-reviewers` | Write | Guardrail review and stewardship. |
+| `poc-ai-sdlc-engineers` | Read | Access to approved guidance. |
 
 **Step 4: Validate effective access.** Confirm that the repository is private, the intended teams can perform their work, engineers have read access, administrative privileges are appropriately restricted and inherited permissions do not undermine separation of duties.
 
@@ -191,7 +191,7 @@ Creating directories for agents and skills **does not approve or enable autonomo
 The resulting layout is:
 
 ```text
-platform-ai-sdlc-guardrails/
+poc-ai-sdlc-guardrails/
 ├── README.md
 ├── VERSION
 ├── CHANGELOG.md
@@ -236,10 +236,10 @@ normative-level: MUST
 owner: Engineering Foundations
 reviewers:
   - Security
-  - platform-ai-sdlc-guardrail-reviewers
+  - poc-ai-sdlc-guardrail-reviewers
 scope:
   repository-property:
-    sdlc-platform: platform-ai-sdlc
+    sdlc-platform: poc-ai-sdlc
 control:
   type: github-ruleset
   ruleset: organisation-default-branch
