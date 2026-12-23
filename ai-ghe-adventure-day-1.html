@@ -53,7 +53,7 @@
 <p><img alt="Agent Ubuntu" src="../images/agent-ubuntu-mini.png"></p>
 <p><strong>🧭 <a href="/zero-or-one-not-fault-lines-2029-ubuntu-vision.html">Agent Ubuntu</a> takes the storytelling wheel</strong>, joined by three brave humanoids, Sanjana, John, and Willy-Peter, on an engineering adventure filled with discoveries, guardrails, and the occasional Cowabunga moment! Checkout <a href="https://wsbctechnicalblog.github.io/pages/authors.html">authors</a> to get to know my fellow companions.
 </p>
-<p>** ⚠️ Pilot reminder:** Our <code>platform-ai-sdlc</code> organisation is a proof of concept, not an approved production implementation. We are exploring, validating and refining the configuration before establishing an enterprise standard.
+<p>** ⚠️ Pilot reminder:** Our <code>poc-ai-sdlc</code> organisation is a proof of concept, not an approved production implementation. We are exploring, validating and refining the configuration before establishing an enterprise standard.
 </p>
 </blockquote>
 <p>Hello, humanoids! Agent Ubuntu here. I have teamed up with Sanjana, John and Willy to explore how we can create an engineering foundation where humans and AI agents can collaborate responsibly. Expect experiments, a few surprises and, hopefully, some Cowabunga moments.</p>
@@ -130,17 +130,17 @@
 </thead>
 <tbody>
 <tr>
-<td><code>platform-ai-sdlc-guardrails</code></td>
+<td><code>poc-ai-sdlc-guardrails</code></td>
 <td>Canonical policies, instructions, controls, validation and exceptions.</td>
 <td>Required</td>
 </tr>
 <tr>
-<td><code>platform-ai-sdlc-workflows</code></td>
+<td><code>poc-ai-sdlc-workflows</code></td>
 <td>Centrally approved reusable build, test, security and deployment workflows.</td>
 <td>Required</td>
 </tr>
 <tr>
-<td><code>platform-ai-sdlc-repository-template</code></td>
+<td><code>poc-ai-sdlc-repository-template</code></td>
 <td>Standard starting point for application repositories.</td>
 <td>Required</td>
 </tr>
@@ -164,18 +164,18 @@
 <p><em>Figure 1: Establishing the authoritative source for engineering governance.</em></p>
 <p><img alt="Cover" src="/images/ai-ghe-adventure-day-1-1.png"></p>
 </blockquote>
-<h3>Exercise 2.1: Create <code>platform-ai-sdlc-guardrails</code></h3>
+<h3>Exercise 2.1: Create <code>poc-ai-sdlc-guardrails</code></h3>
 <h4>🔎 WHAT are we looking at?</h4>
 <p>A private GitHub repository for engineering policies, instructions, reusable context, validation rules and exceptions. It is not an application-code repository.</p>
 <h4>💡 WHY are we looking at it?</h4>
 <p>Without a common source of truth, teams can interpret the same standards differently. AI agents could amplify that inconsistency by following outdated or incomplete instructions. We want one controlled place to author, review, version and distribute policy.</p>
 <p><strong>Our hypothesis:</strong> Managing engineering guardrails like software improves consistency, traceability and reuse.</p>
 <h4>🛠️ HOW do we complete it?</h4>
-<p><strong>Step 1: Open the pilot organisation.</strong> Navigate to <code>platform-ai-sdlc</code> in GitHub Enterprise Cloud.</p>
+<p><strong>Step 1: Open the pilot organisation.</strong> Navigate to <code>poc-ai-sdlc</code> in GitHub Enterprise Cloud.</p>
 <p><strong>Step 2: Create the repository.</strong></p>
 <ol>
 <li>Open <strong>Repositories</strong> and select <strong>New repository</strong>.</li>
-<li>Name it <code>platform-ai-sdlc-guardrails</code>.</li>
+<li>Name it <code>poc-ai-sdlc-guardrails</code>.</li>
 <li>Set visibility to <strong>Private</strong>.</li>
 <li>Initialise with <code>README.md</code> and create the repository.</li>
 </ol>
@@ -190,22 +190,22 @@
 </thead>
 <tbody>
 <tr>
-<td><code>platform-ai-sdlc-org-owners</code></td>
+<td><code>poc-ai-sdlc-org-owners</code></td>
 <td>Admin</td>
 <td>Organisation-level administration and oversight.</td>
 </tr>
 <tr>
-<td><code>platform-ai-sdlc-repo-admins</code></td>
+<td><code>poc-ai-sdlc-repo-admins</code></td>
 <td>Maintain</td>
 <td>Repository maintenance without unrestricted administration.</td>
 </tr>
 <tr>
-<td><code>platform-ai-sdlc-guardrail-reviewers</code></td>
+<td><code>poc-ai-sdlc-guardrail-reviewers</code></td>
 <td>Write</td>
 <td>Guardrail review and stewardship.</td>
 </tr>
 <tr>
-<td><code>platform-ai-sdlc-engineers</code></td>
+<td><code>poc-ai-sdlc-engineers</code></td>
 <td>Read</td>
 <td>Access to approved guidance.</td>
 </tr>
@@ -264,7 +264,7 @@
 <li><code>distribution/apm/</code> (reserved for a separately approved Agent Package Manager pilot).</li>
 </ul>
 <p>The resulting layout is:</p>
-<div class="highlight"><pre><span></span><code>platform-ai-sdlc-guardrails/
+<div class="highlight"><pre><span></span><code>poc-ai-sdlc-guardrails/
 ├── README.md
 ├── VERSION
 ├── CHANGELOG.md
@@ -306,10 +306,10 @@
 <span class="nt">owner</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Engineering Foundations</span>
 <span class="nt">reviewers</span><span class="p">:</span>
 <span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Security</span>
-<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">platform-ai-sdlc-guardrail-reviewers</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">poc-ai-sdlc-guardrail-reviewers</span>
 <span class="nt">scope</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">repository-property</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">sdlc-platform</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">platform-ai-sdlc</span>
+<span class="w">    </span><span class="nt">sdlc-platform</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">poc-ai-sdlc</span>
 <span class="nt">control</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">github-ruleset</span>
 <span class="w">  </span><span class="nt">ruleset</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisation-default-branch</span>
@@ -447,9 +447,9 @@
            <div class="large-6 tag-cloud column">
                 <h3>Tags</h3>
                 <ul>
-                    <li><a href="https://wsbctechnicalblog.github.io/tag/ai.html">ai</a>(44)</li>
-                    <li><a href="https://wsbctechnicalblog.github.io/tag/github-enterprise.html">github-enterprise</a>(1)</li>
-                    <li><a href="https://wsbctechnicalblog.github.io/tag/engineering.html">engineering</a>(105)</li>
+                    <li><a href="https://wsbctechnicalblog.github.io/tag/ai.html">ai</a>(45)</li>
+                    <li><a href="https://wsbctechnicalblog.github.io/tag/github-enterprise.html">github-enterprise</a>(2)</li>
+                    <li><a href="https://wsbctechnicalblog.github.io/tag/engineering.html">engineering</a>(106)</li>
                     <li><a href="https://wsbctechnicalblog.github.io/tag/journal.html">journal</a>(32)</li>
                     <li><a href="https://wsbctechnicalblog.github.io/tag/agile.html">agile</a>(37)</li>
                     <li><a href="https://wsbctechnicalblog.github.io/tag/water-cooler.html">water-cooler</a>(5)</li>
@@ -514,7 +514,7 @@
                 <ul>
                     <li><a href="https://wsbctechnicalblog.github.io/category/events.html">Events</a> (10)</li>
                     <li><a href="https://wsbctechnicalblog.github.io/category/misc.html">misc</a> (2)</li>
-                    <li class="active"><a href="https://wsbctechnicalblog.github.io/category/posts.html">Posts</a> (275)</li>
+                    <li class="active"><a href="https://wsbctechnicalblog.github.io/category/posts.html">Posts</a> (276)</li>
                 </ul>
              
             </div>
