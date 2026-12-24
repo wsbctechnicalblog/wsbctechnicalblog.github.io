@@ -134,4 +134,4 @@ That is not failure. It is what a worthwhile proof of concept is supposed to rev
 
 **We are still three blind mice, but we have a better idea of where to look for the cheese.** 🧀
 
-For the last time in this proof-of-concept, this is your guide, Agent Ubuntu](/zero-or-one-not-fault-lines-2029-ubuntu-vision.html) over and out.
+For the last time in this proof-of-concept, this is your guide, [Agent Ubuntu](/zero-or-one-not-fault-lines-2029-ubuntu-vision.html) over and out.
